@@ -272,6 +272,7 @@ export const Cart = {
           document.getElementById('item-total-' + idx).textContent = (price * newQty).toLocaleString('vi-VN') + '₫';
           document.getElementById('item-detail-' + idx).textContent = price.toLocaleString('vi-VN') + '₫ x ' + newQty;
           updateTotals();
+          if (window.updateCartBadge) window.updateCartBadge();
         }
       });
     });
@@ -295,6 +296,7 @@ export const Cart = {
             document.getElementById('item-detail-' + idx).textContent = newQty > 1 ? price.toLocaleString('vi-VN') + '₫ x ' + newQty : '';
           }
           updateTotals();
+          if (window.updateCartBadge) window.updateCartBadge();
         }
       });
     });
@@ -313,6 +315,7 @@ export const Cart = {
           if (row) row.remove();
           updateTotals();
         }
+        if (window.updateCartBadge) window.updateCartBadge();
         window.showToast('Đã xóa sản phẩm khỏi giỏ hàng', 'info');
       });
     });

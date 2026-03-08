@@ -233,6 +233,7 @@ export const Login = {
         window.App.user = null;
         window.App.cart = [];
         window.App.save();
+        if (window.updateCartBadge) window.updateCartBadge();
         window.showToast('Đã đăng xuất thành công', 'info');
         const authBtn = document.getElementById('authBtn');
         if (authBtn) authBtn.textContent = 'Đăng nhập';

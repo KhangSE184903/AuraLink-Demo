@@ -117,6 +117,7 @@ export const Shop = {
           const product = products.find(p => p.id === id);
           window.App.cart.push({ ...product });
           window.App.save();
+          if (window.updateCartBadge) window.updateCartBadge();
           window.showToast(`Đã thêm ${product.name} vào giỏ hàng`, 'cart');
 
           // Micro-animation on button

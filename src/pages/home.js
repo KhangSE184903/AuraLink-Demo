@@ -100,137 +100,68 @@ export const Home = {
         </section>
 
         <!-- ==============================
-             TAROT ĐẶC QUYỀN — Stitch AI Section
+             HÀNH TRÌNH TAROT — User Flow
              ============================== -->
         <section style="padding: 60px 0;" class="slide-up">
-          <div style="text-align: center; margin-bottom: 32px;">
-            <h2 style="margin-bottom: 8px;">Tarot Đặc Quyền</h2>
+          <div style="text-align: center; margin-bottom: 40px;">
+            <h2 style="margin-bottom: 8px;">Hành Trình Tarot Của Bạn</h2>
             <p style="color: var(--text-secondary); max-width: 520px; margin: 0 auto; font-size: 0.9rem;">
-              Hệ thống trải bài Tarot 3 lá — Quá Khứ, Hiện Tại, Tương Lai — dành riêng cho chủ sở hữu móc khóa AuraLink.
+              Từ viên đá phong thủy đến lá bài vận mệnh — chỉ 4 bước đơn giản.
             </p>
           </div>
-
-          <div class="grid grid-cols-2" style="gap: 32px; align-items: center; max-width: 900px; margin: 0 auto;">
-            <!-- Left: Visual -->
-            <div style="text-align: center;">
-              <div style="display: flex; gap: 12px; justify-content: center; margin-bottom: 24px;">
-                <div class="glass-card" style="width: 100px; height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 12px; border-color: rgba(212,175,55,0.3);">
-                  <span style="font-size: 2rem; margin-bottom: 6px;">🗝️</span>
-                  <span style="font-size: 0.6rem; font-weight: 600; letter-spacing: 1px; color: var(--text-muted);">QUÁ KHỨ</span>
-                </div>
-                <div class="glass-card" style="width: 100px; height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 12px; border-color: rgba(212,175,55,0.3); transform: translateY(-10px);">
-                  <span style="font-size: 2rem; margin-bottom: 6px;">⚡</span>
-                  <span style="font-size: 0.6rem; font-weight: 600; letter-spacing: 1px; color: var(--text-muted);">HIỆN TẠI</span>
-                </div>
-                <div class="glass-card" style="width: 100px; height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 12px; border-color: rgba(212,175,55,0.3);">
-                  <span style="font-size: 2rem; margin-bottom: 6px;">🌟</span>
-                  <span style="font-size: 0.6rem; font-weight: 600; letter-spacing: 1px; color: var(--text-muted);">TƯƠNG LAI</span>
-                </div>
-              </div>
-              <a href="#/tarot" class="btn btn-secondary">Trải Bài Ngay 🔮</a>
+          <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; max-width: 900px; margin: 0 auto;">
+            <div class="glass-card" style="text-align: center; padding: 24px 16px; border-color: rgba(212,175,55,0.15);">
+              <div style="width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, var(--purple-primary), var(--gold-primary)); display: flex; align-items: center; justify-content: center; margin: 0 auto 14px; font-size: 0.85rem; color: white; font-weight: 700;">1</div>
+              <h4 style="font-size: 0.88rem; margin-bottom: 6px; font-family: var(--font-body);">Mua đá phong thủy</h4>
+              <p style="font-size: 0.78rem; color: var(--text-secondary); line-height: 1.5;">Chọn viên đá phù hợp Mệnh Ngũ Hành, mỗi sản phẩm tích hợp chip NFC riêng.</p>
             </div>
-
-            <!-- Right: Info -->
-            <div>
-              <h3 style="font-size: 1.2rem; margin-bottom: 16px;">Trải nghiệm Tarot cá nhân hóa</h3>
-              <div style="display: flex; flex-direction: column; gap: 16px;">
-                <div style="display: flex; gap: 12px; align-items: start;">
-                  <div style="width: 32px; height: 32px; border-radius: 50%; background: var(--purple-primary); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 0.8rem; color: white; font-weight: 700;">1</div>
-                  <div>
-                    <h4 style="font-family: var(--font-body); font-size: 0.9rem; font-weight: 600; margin-bottom: 4px;">Mua sản phẩm AuraLink</h4>
-                    <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.5;">Chọn viên đá phong thủy phù hợp với Mệnh Ngũ Hành của bạn.</p>
-                  </div>
-                </div>
-                <div style="display: flex; gap: 12px; align-items: start;">
-                  <div style="width: 32px; height: 32px; border-radius: 50%; background: var(--purple-primary); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 0.8rem; color: white; font-weight: 700;">2</div>
-                  <div>
-                    <h4 style="font-family: var(--font-body); font-size: 0.9rem; font-weight: 600; margin-bottom: 4px;">Nhận NFC ID độc quyền</h4>
-                    <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.5;">Sau khi thanh toán, hệ thống tự động cấp mã NFC và tài khoản Premium.</p>
-                  </div>
-                </div>
-                <div style="display: flex; gap: 12px; align-items: start;">
-                  <div style="width: 32px; height: 32px; border-radius: 50%; background: var(--purple-primary); display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 0.8rem; color: white; font-weight: 700;">3</div>
-                  <div>
-                    <h4 style="font-family: var(--font-body); font-size: 0.9rem; font-weight: 600; margin-bottom: 4px;">Trải bài xem vận mệnh</h4>
-                    <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.5;">Khám phá 3 lá bài từ vũ trụ — giải mã Quá Khứ, Hiện Tại, Tương Lai.</p>
-                  </div>
-                </div>
-              </div>
+            <div class="glass-card" style="text-align: center; padding: 24px 16px; border-color: rgba(212,175,55,0.15);">
+              <div style="width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, var(--purple-primary), var(--gold-primary)); display: flex; align-items: center; justify-content: center; margin: 0 auto 14px; font-size: 0.85rem; color: white; font-weight: 700;">2</div>
+              <h4 style="font-size: 0.88rem; margin-bottom: 6px; font-family: var(--font-body);">Quét NFC kích hoạt</h4>
+              <p style="font-size: 0.78rem; color: var(--text-secondary); line-height: 1.5;">Chạm điện thoại vào viên đá qua Cổng NFC để kích hoạt và mở khóa Tarot Premium.</p>
+            </div>
+            <div class="glass-card" style="text-align: center; padding: 24px 16px; border-color: rgba(212,175,55,0.15);">
+              <div style="width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, var(--purple-primary), var(--gold-primary)); display: flex; align-items: center; justify-content: center; margin: 0 auto 14px; font-size: 0.85rem; color: white; font-weight: 700;">3</div>
+              <h4 style="font-size: 0.88rem; margin-bottom: 6px; font-family: var(--font-body);">Chọn chủ đề & câu hỏi</h4>
+              <p style="font-size: 0.78rem; color: var(--text-secondary); line-height: 1.5;">Chọn lĩnh vực quan tâm (tình yêu, tài chính, sự nghiệp...) và đặt câu hỏi cho vũ trụ.</p>
+            </div>
+            <div class="glass-card" style="text-align: center; padding: 24px 16px; border-color: rgba(212,175,55,0.15);">
+              <div style="width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, var(--purple-primary), var(--gold-primary)); display: flex; align-items: center; justify-content: center; margin: 0 auto 14px; font-size: 0.85rem; color: white; font-weight: 700;">4</div>
+              <h4 style="font-size: 0.88rem; margin-bottom: 6px; font-family: var(--font-body);">Rút bài & nhận luận giải</h4>
+              <p style="font-size: 0.78rem; color: var(--text-secondary); line-height: 1.5;">Rút 3 lá từ bộ 78 lá Tarot, AI Gemini phân tích Quá Khứ, Hiện Tại, Tương Lai.</p>
             </div>
           </div>
+
         </section>
 
         <!-- ==============================
-             TAROT READINGS PREVIEW
+             TAROT PREMIUM — Features
              ============================== -->
         <section style="padding: 60px 0;" class="slide-up">
-          <div style="text-align: center; margin-bottom: 32px;">
-            <h2 style="margin-bottom: 8px;">Tarot Readings</h2>
-            <p style="color: var(--text-secondary); max-width: 520px; margin: 0 auto; font-size: 0.9rem;">
-              Mỗi lần trải bài là một cuộc đối thoại với vũ trụ — lá bài phản chiếu năng lượng hiện tại của bạn.
+          <div style="text-align: center; margin-bottom: 40px;">
+            <h2 style="margin-bottom: 8px;">Trải Nghiệm Tarot Premium</h2>
+            <p style="color: var(--text-secondary); max-width: 560px; margin: 0 auto; font-size: 0.9rem;">
+              Hệ thống Tarot độc quyền kết hợp bộ bài 78 lá truyền thống và trí tuệ nhân tạo AI Gemini — luận giải cá nhân hóa cho riêng bạn.
             </p>
           </div>
-          <div class="grid grid-cols-3" style="max-width: 800px; margin: 0 auto;">
-            <div class="glass-card" style="text-align: center; padding: 24px; border-color: rgba(212,175,55,0.2);">
-              <span style="font-size: 2.5rem; display: block; margin-bottom: 12px;">🗝️</span>
-              <h3 style="font-size: 1rem; margin-bottom: 8px; color: var(--gold-primary);">Chìa Khóa</h3>
-              <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.5;">Mở cánh cửa bí ẩn đã đóng, giải phóng năng lượng tích cực.</p>
+          <div class="grid grid-cols-3" style="max-width: 900px; margin: 0 auto; gap: 20px;">
+            <div class="glass-card" style="padding: 28px; border-color: rgba(168,85,247,0.15);">
+              <div style="width: 48px; height: 48px; border-radius: 12px; background: rgba(168,85,247,0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; font-size: 1.5rem;">🃏</div>
+              <h3 style="font-size: 1rem; margin-bottom: 8px; font-family: var(--font-body);">Bộ bài 78 lá</h3>
+              <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.6;">22 lá Major Arcana và 56 lá Minor Arcana — hiệu ứng xào bài sống động trước mỗi lần rút.</p>
             </div>
-            <div class="glass-card" style="text-align: center; padding: 24px; border-color: rgba(212,175,55,0.2);">
-              <span style="font-size: 2.5rem; display: block; margin-bottom: 12px;">⚡</span>
-              <h3 style="font-size: 1rem; margin-bottom: 8px; color: var(--gold-primary);">Sức Mạnh</h3>
-              <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.5;">Năng lượng đang dồi dào, tập trung và hành động ngay.</p>
+            <div class="glass-card" style="padding: 28px; border-color: rgba(212,175,55,0.15);">
+              <div style="width: 48px; height: 48px; border-radius: 12px; background: rgba(212,175,55,0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; font-size: 1.5rem;">🤖</div>
+              <h3 style="font-size: 1rem; margin-bottom: 8px; font-family: var(--font-body);">AI Gemini luận giải</h3>
+              <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.6;">Trí tuệ nhân tạo phân tích 3 lá bài theo ngữ cảnh câu hỏi — đưa ra lời khuyên chi tiết và sâu sắc.</p>
             </div>
-            <div class="glass-card" style="text-align: center; padding: 24px; border-color: rgba(212,175,55,0.2);">
-              <span style="font-size: 2.5rem; display: block; margin-bottom: 12px;">🌟</span>
-              <h3 style="font-size: 1rem; margin-bottom: 8px; color: var(--gold-primary);">Ngôi Sao</h3>
-              <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.5;">Ánh sáng dẫn lối, vũ trụ sắp mang đến điều tuyệt vời.</p>
+            <div class="glass-card" style="padding: 28px; border-color: rgba(34,197,94,0.15);">
+              <div style="width: 48px; height: 48px; border-radius: 12px; background: rgba(34,197,94,0.1); display: flex; align-items: center; justify-content: center; margin-bottom: 16px; font-size: 1.5rem;">📜</div>
+              <h3 style="font-size: 1rem; margin-bottom: 8px; font-family: var(--font-body);">Lưu lịch sử trải bài</h3>
+              <p style="font-size: 0.82rem; color: var(--text-secondary); line-height: 1.6;">Mọi lần trải bài được lưu lại để xem lại bất cứ lúc nào — theo dõi hành trình vận mệnh theo thời gian.</p>
             </div>
           </div>
-        </section>
 
-        <!-- ==============================
-             KHÁCH HÀNG — Testimonials
-             ============================== -->
-        <section style="padding: 60px 0;" class="slide-up">
-          <div style="text-align: center; margin-bottom: 32px;">
-            <h2 style="margin-bottom: 8px;">Khách Hàng Nói Về AuraLink</h2>
-          </div>
-          <div class="grid grid-cols-3" style="max-width: 900px; margin: 0 auto;">
-            <div class="glass-card" style="padding: 24px;">
-              <div style="display: flex; gap: 10px; align-items: center; margin-bottom: 14px;">
-                <div style="width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, var(--purple-primary), var(--gold-primary)); display: flex; align-items: center; justify-content: center; font-size: 1rem;">👩</div>
-                <div>
-                  <p style="font-weight: 600; font-size: 0.88rem;">Trần Thị Thu</p>
-                  <p style="font-size: 0.72rem; color: var(--text-muted);">Mệnh Thủy</p>
-                </div>
-              </div>
-              <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.6; font-style: italic;">"Lần đầu tiên tôi cảm thấy viên đá phong thủy thực sự kết nối được với mình. Chức năng Tarot rất thú vị!"</p>
-              <div style="margin-top: 10px; color: var(--gold-primary); font-size: 0.75rem;">⭐⭐⭐⭐⭐</div>
-            </div>
-            <div class="glass-card" style="padding: 24px;">
-              <div style="display: flex; gap: 10px; align-items: center; margin-bottom: 14px;">
-                <div style="width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, var(--gold-primary), #FB923C); display: flex; align-items: center; justify-content: center; font-size: 1rem;">👨</div>
-                <div>
-                  <p style="font-weight: 600; font-size: 0.88rem;">Nguyễn Minh An</p>
-                  <p style="font-size: 0.72rem; color: var(--text-muted);">Mệnh Kim</p>
-                </div>
-              </div>
-              <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.6; font-style: italic;">"Ý tưởng NFC cực kỳ sáng tạo. Chỉ cần chạm điện thoại vào đá là xem được profile năng lượng."</p>
-              <div style="margin-top: 10px; color: var(--gold-primary); font-size: 0.75rem;">⭐⭐⭐⭐⭐</div>
-            </div>
-            <div class="glass-card" style="padding: 24px;">
-              <div style="display: flex; gap: 10px; align-items: center; margin-bottom: 14px;">
-                <div style="width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #F472B6, var(--purple-primary)); display: flex; align-items: center; justify-content: center; font-size: 1rem;">👩</div>
-                <div>
-                  <p style="font-weight: 600; font-size: 0.88rem;">Lê Hồng Nhung</p>
-                  <p style="font-size: 0.72rem; color: var(--text-muted);">Mệnh Hỏa</p>
-                </div>
-              </div>
-              <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.6; font-style: italic;">"Tôi mua làm quà tặng bạn bè, ai cũng thích. Viên đá đẹp và ý nghĩa, xem Tarot mỗi ngày rất vui."</p>
-              <div style="margin-top: 10px; color: var(--gold-primary); font-size: 0.75rem;">⭐⭐⭐⭐⭐</div>
-            </div>
-          </div>
         </section>
 
         <!-- ==============================

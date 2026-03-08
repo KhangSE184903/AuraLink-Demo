@@ -68,6 +68,7 @@ function updateCartBadge() {
         badge.style.display = count > 0 ? 'flex' : 'none';
     }
 }
+window.updateCartBadge = updateCartBadge;
 
 // --- Router ---
 const routes = {
